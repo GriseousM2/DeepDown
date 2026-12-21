@@ -36,7 +36,6 @@ To run locally on your machine:
 -
 - Ensure **Unreal Engine 5.7.4** and **Git LFS** are installed on your machine.
 - Clone this repository: git clone https://github.com/GriseousM2/DeepDown.git
-- (if using C++) Right click "DeepDown.uproject" and select Generate Visual Studio project files
 - Double click "DeepDown.uproject" to open.
 
 Credits:
